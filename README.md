@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#verification)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234958-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4958)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 This directory contains a complete, machine-verified disproof of **Theorem 1.24** (`theorem16.7.13`, claimed as the solution to **Problem 1**) and **Corollary 1.25 (ii)** (`corollary17.5.14`) in:
