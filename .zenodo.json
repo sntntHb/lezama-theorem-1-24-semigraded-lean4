@@ -1,0 +1,23 @@
+{
+  "title": "Refutation of Theorem 1.24 and Corollary 1.25 (ii) in Lezama (2021)",
+  "description": "This directory contains a complete, machine-verified disproof of Theorem 1.24 (theorem16.7.13, claimed as the solution to Problem 1) and Corollary 1.25 (ii) (corollary17.5.14) in:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1908.04880",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
